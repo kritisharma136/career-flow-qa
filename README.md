@@ -135,7 +135,17 @@ The following AI tools were used during development:
   - Reusable method generation
   - Minor refactoring assistance
 
-Final implementation decisions, debugging, and validation were performed manually.
+During this assignment, I used ChatGPT and GitHub Copilot as part of my QA workflow to improve productivity and review overall test coverage.
+
+ChatGPT was primarily used for brainstorming edge cases, validating synchronization approaches in Playwright, and reviewing the structure of the AI feature test scenarios. It was also helpful in identifying potential regression areas and improving the clarity of assertions in the automation flow.
+
+GitHub Copilot was used within VS Code for locator suggestions, reusable method generation, and minor refactoring while implementing the Page Object Model structure.
+
+One particularly useful outcome was identifying a synchronization issue in the negative login flow where navigation waits were causing flaky execution. Adjusting the synchronization strategy improved the reliability of the tests both locally and in CI execution.
+
+There were also cases where AI-generated suggestions needed manual correction. For example, some locator recommendations were either overly generic or unstable, so I replaced them with more reliable selectors to improve test stability and maintainability.
+
+Overall, AI tools were used as productivity accelerators while final implementation decisions, validation, and debugging were handled manually.
 
 ---
 
