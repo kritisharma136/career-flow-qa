@@ -23,10 +23,7 @@ export class LoginPage {
   await this.username.fill(user);
   await this.password.fill(pass);
 
-  await Promise.all([
-    this.page.waitForNavigation(),   // waits for page load
-    this.loginBtn.click()
-  ]);
+ await this.loginBtn.click();
 }
 
   async verifyLoginPageLoaded() {
