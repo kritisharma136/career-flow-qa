@@ -1,8 +1,8 @@
-# Careerflow AI - QA Assignment
+
 
 ## Overview
 
-This project contains the UI automation framework developed for the Careerflow AI QA Engineer technical assignment. The framework is implemented using Playwright with TypeScript and follows the Page Object Model (POM) design pattern for better maintainability, readability, and reusability.
+The framework is implemented using Playwright with TypeScript and follows the Page Object Model (POM) design pattern for better maintainability, readability, and reusability.
 
 The automation suite covers both positive and negative test scenarios with assertion-based validations and GitHub Actions CI integration.
 
